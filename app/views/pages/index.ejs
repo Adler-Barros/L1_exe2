@@ -1,0 +1,25 @@
+
+
+    <<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Dia da Semana</title>
+</head>
+<body>
+    <h1>Descubra o Dia da Semana</h1>
+    
+    <form action="/verificar" method="POST">
+        <input type="number" name="numero" placeholder="Digite um número (1-7)" required>
+        <button type="submit">Verificar</button>
+    </form>
+
+    <% if (resultado) { %>
+        <hr>
+        <h2><%= resultado %></h2>
+    <% } %>
+</body>
+</html>
+
+</body>
+</html>
